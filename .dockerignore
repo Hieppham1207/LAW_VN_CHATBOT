@@ -1,0 +1,16 @@
+.conda/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+.env
+Dockerfile*
+docker-compose*
+README.md
+evaluation/dataset.json
+evaluation/evaluate_retrieval.py
+evaluation/metrics.py
+crawler+process/

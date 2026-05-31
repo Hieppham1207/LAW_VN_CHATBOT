@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Người lao động được nghỉ bao nhiêu ngày phép năm?",
+    "answer": "Người lao động làm việc đủ 12 tháng cho một người sử dụng lao động được nghỉ hằng năm ít nhất 12 ngày làm việc và hưởng nguyên lương theo quy định của Bộ luật Lao động."
+  },
+  {
+    "question": "Thời gian thử việc tối đa là bao lâu?",
+    "answer": "Thời gian thử việc phụ thuộc vào tính chất công việc nhưng không quá 180 ngày đối với chức danh quản lý doanh nghiệp và không quá 60 ngày đối với công việc yêu cầu trình độ cao đẳng trở lên."
+  },
+  {
+    "question": "Người lao động có được đơn phương chấm dứt hợp đồng lao động không?",
+    "answer": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động nếu thực hiện đúng thời hạn báo trước theo quy định hoặc thuộc trường hợp được nghỉ ngay mà không cần báo trước."
+  },
+  {
+    "question": "Tiền lương làm thêm giờ được tính như thế nào?",
+    "answer": "Tiền lương làm thêm giờ vào ngày thường ít nhất bằng 150%, ngày nghỉ hằng tuần ít nhất bằng 200% và ngày lễ, tết ít nhất bằng 300% chưa bao gồm tiền lương ngày lễ, tết."
+  },
+  {
+    "question": "Người sử dụng lao động có được giữ bản chính giấy tờ của người lao động không?",
+    "answer": "Người sử dụng lao động không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động."
+  },
+  {
+    "question": "Người lao động nữ được nghỉ thai sản bao lâu?",
+    "answer": "Lao động nữ sinh con được nghỉ hưởng chế độ thai sản 6 tháng theo quy định của Luật Bảo hiểm xã hội."
+  },
+  {
+    "question": "Khi nào người lao động được nhận trợ cấp thôi việc?",
+    "answer": "Người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên và chấm dứt hợp đồng lao động hợp pháp có thể được hưởng trợ cấp thôi việc đối với thời gian chưa tham gia bảo hiểm thất nghiệp."
+  },
+  {
+    "question": "Mức lương tối thiểu vùng được áp dụng như thế nào?",
+    "answer": "Mức lương tối thiểu vùng được Chính phủ quy định theo từng địa bàn và là căn cứ để người sử dụng lao động thỏa thuận tiền lương với người lao động."
+  },
+  {
+    "question": "Người lao động có được nghỉ việc riêng hưởng nguyên lương không?",
+    "answer": "Người lao động được nghỉ việc riêng hưởng nguyên lương trong một số trường hợp như kết hôn, con kết hôn hoặc bố mẹ qua đời theo số ngày luật định."
+  },
+  {
+    "question": "Hợp đồng lao động có bắt buộc phải lập bằng văn bản không?",
+    "answer": "Hợp đồng lao động thông thường phải được giao kết bằng văn bản hoặc dưới hình thức điện tử có giá trị như văn bản, trừ một số trường hợp đặc biệt."
+  },
+  {
+    "question": "Ai phải nộp thuế thu nhập cá nhân?",
+    "answer": "Cá nhân cư trú có thu nhập chịu thuế phát sinh trong và ngoài lãnh thổ Việt Nam và cá nhân không cư trú có thu nhập chịu thuế phát sinh tại Việt Nam phải thực hiện nghĩa vụ thuế theo quy định."
+  },
+  {
+    "question": "Mức giảm trừ gia cảnh đối với bản thân người nộp thuế là bao nhiêu?",
+    "answer": "Hiện nay mức giảm trừ gia cảnh đối với bản thân người nộp thuế là 11 triệu đồng mỗi tháng."
+  },
+  {
+    "question": "Mức giảm trừ gia cảnh đối với người phụ thuộc là bao nhiêu?",
+    "answer": "Mức giảm trừ gia cảnh đối với mỗi người phụ thuộc là 4,4 triệu đồng mỗi tháng."
+  },
+  {
+    "question": "Thu nhập từ tiền lương, tiền công được tính thuế như thế nào?",
+    "answer": "Thu nhập từ tiền lương, tiền công của cá nhân cư trú được áp dụng biểu thuế lũy tiến từng phần sau khi trừ các khoản giảm trừ theo quy định."
+  },
+  {
+    "question": "Khi nào phải quyết toán thuế thu nhập cá nhân?",
+    "answer": "Cá nhân có số thuế phải nộp thêm hoặc có nhu cầu hoàn thuế thường thực hiện quyết toán thuế vào cuối kỳ tính thuế theo thời hạn quy định của cơ quan thuế."
+  },
+  {
+    "question": "Tiền thưởng Tết có phải chịu thuế thu nhập cá nhân không?",
+    "answer": "Tiền thưởng Tết được tính vào thu nhập chịu thuế từ tiền lương, tiền công và phải kê khai nộp thuế theo quy định."
+  },
+  {
+    "question": "Thu nhập từ chuyển nhượng bất động sản có phải nộp thuế không?",
+    "answer": "Thu nhập từ chuyển nhượng bất động sản thuộc diện chịu thuế thu nhập cá nhân, trừ một số trường hợp được miễn thuế theo quy định."
+  },
+  {
+    "question": "Người phụ thuộc gồm những ai?",
+    "answer": "Người phụ thuộc có thể là con, vợ hoặc chồng, cha mẹ hoặc cá nhân khác đáp ứng điều kiện theo quy định của pháp luật thuế."
+  },
+  {
+    "question": "Thu nhập từ làm thêm giờ có được miễn thuế không?",
+    "answer": "Phần tiền lương trả cao hơn do làm việc ban đêm hoặc làm thêm giờ so với tiền lương làm việc trong giờ theo quy định có thể được miễn thuế thu nhập cá nhân."
+  },
+  {
+    "question": "Cá nhân có nhiều nguồn thu nhập có phải quyết toán thuế không?",
+    "answer": "Cá nhân có thu nhập từ nhiều nơi thường phải tự thực hiện quyết toán thuế nếu không đủ điều kiện ủy quyền cho tổ chức trả thu nhập."
+  },
+  {
+    "question": "Bảo hiểm xã hội bắt buộc áp dụng đối với những đối tượng nào?",
+    "answer": "Người lao động làm việc theo hợp đồng lao động thuộc các trường hợp luật định phải tham gia bảo hiểm xã hội bắt buộc."
+  },
+  {
+    "question": "Mức đóng bảo hiểm xã hội của người lao động là bao nhiêu?",
+    "answer": "Người lao động tham gia bảo hiểm xã hội bắt buộc đóng theo tỷ lệ phần trăm trên tiền lương làm căn cứ đóng theo quy định hiện hành."
+  },
+  {
+    "question": "Điều kiện hưởng lương hưu là gì?",
+    "answer": "Người lao động đủ tuổi nghỉ hưu và có đủ thời gian đóng bảo hiểm xã hội theo quy định thì được hưởng lương hưu."
+  },
+  {
+    "question": "Người lao động nghỉ việc có được nhận bảo hiểm xã hội một lần không?",
+    "answer": "Người lao động có thể được hưởng bảo hiểm xã hội một lần nếu đáp ứng các điều kiện theo quy định của Luật Bảo hiểm xã hội."
+  },
+  {
+    "question": "Thời gian hưởng chế độ ốm đau được tính như thế nào?",
+    "answer": "Thời gian hưởng chế độ ốm đau phụ thuộc vào thời gian đóng bảo hiểm xã hội và điều kiện làm việc của người lao động."
+  },
+  {
+    "question": "Người lao động nam có được hưởng chế độ thai sản khi vợ sinh con không?",
+    "answer": "Người lao động nam đang tham gia bảo hiểm xã hội có thể được nghỉ hưởng chế độ thai sản khi vợ sinh con theo số ngày luật định."
+  },
+  {
+    "question": "Sổ bảo hiểm xã hội dùng để làm gì?",
+    "answer": "Sổ bảo hiểm xã hội ghi nhận quá trình tham gia và là căn cứ để giải quyết các chế độ bảo hiểm xã hội cho người lao động."
+  },
+  {
+    "question": "Người lao động có thể tra cứu quá trình đóng bảo hiểm xã hội ở đâu?",
+    "answer": "Người lao động có thể tra cứu thông tin tham gia bảo hiểm xã hội trên cổng thông tin điện tử hoặc ứng dụng của cơ quan bảo hiểm xã hội."
+  },
+  {
+    "question": "Điều kiện hưởng trợ cấp thất nghiệp là gì?",
+    "answer": "Người lao động chấm dứt hợp đồng lao động và đáp ứng đủ điều kiện về thời gian đóng bảo hiểm thất nghiệp cùng các điều kiện khác theo quy định sẽ được hưởng trợ cấp thất nghiệp."
+  },
+  {
+    "question": "Mức hưởng trợ cấp thất nghiệp được tính như thế nào?",
+    "answer": "Mức hưởng trợ cấp thất nghiệp hằng tháng bằng 60% mức bình quân tiền lương tháng đóng bảo hiểm thất nghiệp của thời gian theo quy định trước khi thất nghiệp."
+  }
+]

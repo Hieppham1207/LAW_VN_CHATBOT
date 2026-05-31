@@ -1,0 +1,33 @@
+FROM python:3.10-slim
+
+# Set environment variables
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    HF_HOME=/app/.cache/huggingface \
+    PIP_DEFAULT_TIMEOUT=300 \
+    PIP_SOCKET_TIMEOUT=300
+
+WORKDIR /app
+
+# Install system dependencies (build-essential needed for some C++ dependencies)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install PyTorch CPU-only first
+# This reduces the download size from ~800MB (GPU PyTorch) to ~150MB, preventing timeouts
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+
+# Install other dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy source code and data
+COPY . .
+
+# Expose port
+EXPOSE 8000
+
+# Command to run backend
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]

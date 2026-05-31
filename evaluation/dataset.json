@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Thời gian thử việc tối đa là bao lâu?",
+    "gold_article": "25"
+  },
+  {
+    "question": "Người lao động được nghỉ hằng năm bao nhiêu ngày?",
+    "gold_article": "113"
+  },
+  {
+    "question": "Người lao động nữ nghỉ thai sản bao lâu?",
+    "gold_article": "139"
+  },
+  {
+    "question": "Lương làm thêm giờ được tính như thế nào?",
+    "gold_article": "98"
+  },
+  {
+    "question": "Thời giờ làm việc bình thường là bao nhiêu giờ một ngày?",
+    "gold_article": "105"
+  },
+  {
+    "question": "Người lao động được nghỉ giữa giờ như thế nào?",
+    "gold_article": "109"
+  },
+  {
+    "question": "Người lao động có được nghỉ lễ, Tết không?",
+    "gold_article": "112"
+  },
+  {
+    "question": "Điều kiện để chấm dứt hợp đồng lao động là gì?",
+    "gold_article": "34"
+  },
+  {
+    "question": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng không?",
+    "gold_article": "36"
+  },
+  {
+    "question": "Người lao động đơn phương chấm dứt hợp đồng cần điều kiện gì?",
+    "gold_article": "35"
+  },
+  {
+    "question": "Tiền lương tối thiểu vùng được quy định như thế nào?",
+    "gold_article": "91"
+  },
+  {
+    "question": "Tiền lương làm căn cứ đóng bảo hiểm được xác định ra sao?",
+    "gold_article": "89"
+  },
+  {
+    "question": "Người lao động có được tạm ứng lương không?",
+    "gold_article": "97"
+  },
+  {
+    "question": "Khi nào người lao động được trả lương?",
+    "gold_article": "96"
+  },
+  {
+    "question": "Người lao động có được nghỉ việc riêng có hưởng lương không?",
+    "gold_article": "115"
+  },
+  {
+    "question": "Quy định về an toàn lao động là gì?",
+    "gold_article": "138"
+  },
+  {
+    "question": "Người sử dụng lao động có trách nhiệm gì về an toàn vệ sinh lao động?",
+    "gold_article": "140"
+  },
+  {
+    "question": "Tai nạn lao động được xử lý như thế nào?",
+    "gold_article": "142"
+  },
+  {
+    "question": "Bệnh nghề nghiệp được hưởng chế độ gì?",
+    "gold_article": "143"
+  },
+  {
+    "question": "Người lao động có được tham gia bảo hiểm xã hội bắt buộc không?",
+    "gold_article": "2"
+  },
+  {
+    "question": "Các hình thức hợp đồng lao động gồm những loại nào?",
+    "gold_article": "20"
+  },
+  {
+    "question": "Hợp đồng lao động phải có những nội dung gì?",
+    "gold_article": "21"
+  },
+  {
+    "question": "Hợp đồng lao động vô hiệu khi nào?",
+    "gold_article": "49"
+  },
+  {
+    "question": "Người lao động có thể ủy quyền ký hợp đồng lao động không?",
+    "gold_article": "18"
+  },
+  {
+    "question": "Thời gian làm thêm giờ tối đa là bao nhiêu?",
+    "gold_article": "107"
+  },
+  {
+    "question": "Người lao động có được nghỉ thai sản khi nhận con nuôi không?",
+    "gold_article": "139"
+  },
+  {
+    "question": "Điều kiện hưởng trợ cấp thất nghiệp là gì?",
+    "gold_article": "49"
+  },
+  {
+    "question": "Người lao động có quyền đình công không?",
+    "gold_article": "199"
+  },
+  {
+    "question": "Quy trình giải quyết tranh chấp lao động như thế nào?",
+    "gold_article": "188"
+  },
+  {
+    "question": "Người lao động có được quyền thành lập công đoàn không?",
+    "gold_article": "170"
+  },
+  {
+    "question": "Thời gian nghỉ ốm đau được quy định ra sao?",
+    "gold_article": "141"
+  },
+  {
+    "question": "Tiền lương khi nghỉ ốm được tính như thế nào?",
+    "gold_article": "141"
+  },
+  {
+    "question": "Người lao động có được làm nhiều công việc cùng lúc không?",
+    "gold_article": "19"
+  },
+  {
+    "question": "Thử việc có phải ký hợp đồng không?",
+    "gold_article": "24"
+  },
+  {
+    "question": "Mức xử lý kỷ luật lao động gồm những hình thức nào?",
+    "gold_article": "124"
+  },
+  {
+    "question": "Người lao động có được hưởng trợ cấp thôi việc không?",
+    "gold_article": "46"
+  },
+  {
+    "question": "Điều kiện hưởng trợ cấp mất việc làm là gì?",
+    "gold_article": "47"
+  },
+  {
+    "question": "Người sử dụng lao động có được giữ giấy tờ của người lao động không?",
+    "gold_article": "17"
+  },
+  {
+    "question": "Thời gian báo trước khi nghỉ việc là bao lâu?",
+    "gold_article": "35"
+  },
+  {
+    "question": "Người lao động có được ký nhiều hợp đồng lao động không?",
+    "gold_article": "19"
+  },
+  {
+    "question": "Quy định về tiền lương trả chậm là gì?",
+    "gold_article": "94"
+  },
+  {
+    "question": "Người lao động có được nghỉ khi kết hôn không?",
+    "gold_article": "115"
+  },
+  {
+    "question": "Người lao động có được nghỉ khi có tang không?",
+    "gold_article": "115"
+  },
+  {
+    "question": "Thời gian làm việc ban đêm được tính như thế nào?",
+    "gold_article": "106"
+  },
+  {
+    "question": "Tiền lương làm việc ban đêm được tính ra sao?",
+    "gold_article": "98"
+  },
+  {
+    "question": "Người lao động có quyền khiếu nại về điều kiện làm việc không?",
+    "gold_article": "188"
+  },
+  {
+    "question": "Người lao động có được đào tạo nghề không?",
+    "gold_article": "60"
+  },
+  {
+    "question": "Trách nhiệm của người sử dụng lao động khi đào tạo là gì?",
+    "gold_article": "62"
+  },
+  {
+    "question": "Người lao động có được chuyển công việc khác không?",
+    "gold_article": "29"
+  },
+  {
+    "question": "Quy định về hợp đồng thử việc là gì?",
+    "gold_article": "25"
+  }
+]
